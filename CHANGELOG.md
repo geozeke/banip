@@ -4,6 +4,22 @@ All notable changes to banip are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project versions follow [PEP 440](https://peps.python.org/pep-0440/).
 
+## [3.0.4] - 2026-12-08
+
+[Compare with 3.0.3](https://github.com/geozeke/banip/compare/v3.0.3...v3.0.4)
+
+### Dependencies
+
+- *(deps-dev)* Bump the python-dependencies group with 2 updates (#182) ([47995ee](https://github.com/geozeke/banip/commit/47995ee4a27c7f0ca7a9943117a1d3e163c4ee76))
+- *(deps-dev)* Bump the python-dependencies group with 3 updates (#183) ([9b50eef](https://github.com/geozeke/banip/commit/9b50eefc65142738a291f63a0c2e31fd279777e7))
+- *(deps)* Bump astral-sh/setup-uv from 10.3.3 to 10.4.0 ([36e3e0a](https://github.com/geozeke/banip/commit/36e3e0a21cd98b3b4cb4c6108072c01192b1298e))
+- *(deps)* Bump github/codeql-action from 4.39.3 to 4.39.4 ([73561dc](https://github.com/geozeke/banip/commit/73561dc419285a351e81fc7be5949d16bdff56d4))
+- *(deps-dev)* Bump zensical (#187) ([fb1206f](https://github.com/geozeke/banip/commit/fb1206fc280d88bf9e8eec781207d0d9448a441c))
+- *(deps)* Bump github/codeql-action from 4.39.4 to 4.39.5 ([0c369d1](https://github.com/geozeke/banip/commit/0c369d14650b6a04b2ec9260ac262859d5888e84))
+- *(deps)* Bump filelock from 4.2.4 to 4.3.0 ([cafd629](https://github.com/geozeke/banip/commit/cafd629d70ee7564769a4763c5e413fe0ae741fa))
+- *(deps-dev)* Bump the python-dependencies group with 2 updates ([de7de05](https://github.com/geozeke/banip/commit/de7de055b27bfc76fdce37d9f96418c5eb4118b7))
+- *(deps)* Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 ([2c66bc9](https://github.com/geozeke/banip/commit/2c66bc93b43188b027a18db3a4ebbd5daaf5aa00))
+
 ## [3.0.3] - 2026-11-13
 
 [Compare with 3.0.2](https://github.com/geozeke/banip/compare/v3.0.2...v3.0.3)

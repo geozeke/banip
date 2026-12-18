@@ -4,6 +4,19 @@ All notable changes to banip are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project versions follow [PEP 440](https://peps.python.org/pep-0440/).
 
+## [3.0.5] - 2026-12-18
+
+[Compare with 3.0.4](https://github.com/geozeke/banip/compare/v3.0.4...v3.0.5)
+
+### Deployment & Operations
+
+- Update uv tooling to v14 ([19cd8d8](https://github.com/geozeke/banip/commit/19cd8d8a4b63dfffc5e949e1a63f60fa7a0ec538))
+
+### Dependencies
+
+- *(deps-dev)* Bump the python-dependencies group with 3 updates ([a07d1ea](https://github.com/geozeke/banip/commit/a07d1ea09a6d09d035c32f655ae0d437c87eabcd))
+- *(deps)* Bump github/codeql-action from 4.39.5 to 4.39.6 ([c671e56](https://github.com/geozeke/banip/commit/c671e568f06632f3a89d2faad91eb566e75046ed))
+
 ## [3.0.4] - 2026-12-08
 
 [Compare with 3.0.3](https://github.com/geozeke/banip/compare/v3.0.3...v3.0.4)

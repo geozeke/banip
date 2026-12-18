@@ -251,7 +251,7 @@ def task_runner(args: Namespace) -> None:
                 update_geolite()
         elif args.action == "status":
             status()
-    except (OSError, RuntimeError, ValueError, requests.RequestException) as exc:
+    except (OSError, RuntimeError, ValueError) as exc:
         print(exc)
         sys.exit(1)
 
